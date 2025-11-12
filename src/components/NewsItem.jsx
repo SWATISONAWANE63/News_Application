@@ -1,4 +1,4 @@
-
+import image from '../assets/news.jpg'
 const NewsItem = ({ title, description, src, url }) => {
   return (
     <div 
@@ -6,7 +6,7 @@ const NewsItem = ({ title, description, src, url }) => {
       style={{ width: "18rem" }}  
     >
       <img 
-        src={src ? src : "https://via.placeholder.com/300x200"}  // fallback image
+        src={src ? src : image}  // fallback image
         className="card-img-top"
         style={{ height: "200px", objectFit: "cover" }}           //  uniform image fit
         alt="news"
@@ -21,3 +21,5 @@ const NewsItem = ({ title, description, src, url }) => {
 };
 
 export default NewsItem;
+
+
